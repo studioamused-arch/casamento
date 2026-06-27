@@ -1,0 +1,6 @@
+{
+  "name": "Casamento Bruno & Camila",
+  "description": "Catálogo interativo de orçamentos e pacotes de fotografia e filmagem para o casamento de Bruno & Camila.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
